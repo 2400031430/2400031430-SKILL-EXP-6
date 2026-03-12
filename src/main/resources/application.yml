@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: Spring_Boot_MVC_Annotations
+server:
+  port: 1022
